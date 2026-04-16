@@ -1,0 +1,423 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+.instruction-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+    /* padding-bottom: 60px; */
+}
+
+/* Hero Section */
+.instruction-hero {
+    background: linear-gradient(135deg, #0aa89e 0%, #35C055 100%);
+    padding: 80px 20px;
+    text-align: center;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.instruction-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="2" fill="rgba(255,255,255,0.1)"/></svg>');
+    opacity: 0.3;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-title {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.hero-title i {
+    font-size: 42px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.hero-subtitle {
+    font-size: 20px;
+    font-weight: 400;
+    opacity: 0.95;
+    line-height: 1.6;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Main Container */
+.instruction-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+/* Section Styling */
+.instruction-section {
+    background: white;
+    border-radius: 20px;
+    padding: 50px 40px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.instruction-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.12);
+}
+
+.followup-section {
+    background: linear-gradient(135deg, #fff 0%, #f8fffe 100%);
+    border: 2px solid #e0f7f5;
+}
+
+/* Section Header */
+.section-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 50px;
+    padding-bottom: 30px;
+    border-bottom: 3px solid #f0f0f0;
+}
+
+.section-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #0aa89e 0%, #35C055 100%);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 32px;
+    box-shadow: 0 5px 15px rgba(10, 168, 158, 0.3);
+    flex-shrink: 0;
+}
+
+.followup-icon {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.section-title-group {
+    flex: 1;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 8px;
+}
+
+.section-subtitle {
+    font-size: 16px;
+    color: #7f8c8d;
+    font-weight: 400;
+}
+
+/* Steps Container */
+.steps-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Step Card */
+.step-card {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 30px;
+    background: #f8f9fa;
+    border-radius: 15px;
+    border-left: 4px solid #0aa89e;
+    transition: all 0.3s ease;
+    animation: fadeInUp 0.6s ease-out backwards;
+}
+
+.step-card:hover {
+    background: white;
+    box-shadow: 0 8px 25px rgba(10, 168, 158, 0.15);
+    transform: translateX(10px);
+    border-left-width: 6px;
+}
+
+.followup-card {
+    border-left-color: #667eea;
+}
+
+.followup-card:hover {
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.15);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Step Number */
+.step-number {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #0aa89e 0%, #35C055 100%);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 18px;
+    box-shadow: 0 4px 12px rgba(10, 168, 158, 0.3);
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.step-number::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transform: rotate(45deg);
+    transition: all 0.5s;
+}
+
+.step-card:hover .step-number::before {
+    animation: shine 0.8s ease-in-out;
+}
+
+@keyframes shine {
+    0% {
+        transform: translateX(-100%) translateY(-100%) rotate(45deg);
+    }
+    100% {
+        transform: translateX(100%) translateY(100%) rotate(45deg);
+    }
+}
+
+.step-number span {
+    font-size: 20px;
+    line-height: 1;
+    margin-bottom: 2px;
+}
+
+.step-number i {
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.followup-number {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+/* Step Content */
+.step-content {
+    flex: 1;
+    padding-top: 5px;
+}
+
+.step-title {
+    font-size: 22px;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.step-description {
+    font-size: 16px;
+    color: #5a6c7d;
+    line-height: 1.7;
+    font-weight: 400;
+}
+
+/* Step Connector */
+.step-connector {
+    position: absolute;
+    left: 45px;
+    bottom: -30px;
+    width: 2px;
+    height: 30px;
+    background: linear-gradient(180deg, #0aa89e, transparent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.followup-card .step-connector {
+    background: linear-gradient(180deg, #667eea, transparent);
+}
+
+.step-connector i {
+    position: absolute;
+    bottom: -8px;
+    color: #0aa89e;
+    font-size: 14px;
+    background: #f8f9fa;
+    padding: 2px;
+}
+
+.followup-card .step-connector i {
+    color: #667eea;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .instruction-hero {
+        padding: 50px 20px;
+    }
+
+    .hero-title {
+        font-size: 28px;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero-title i {
+        font-size: 32px;
+    }
+
+    .hero-subtitle {
+        font-size: 16px;
+    }
+
+    .instruction-container {
+        padding: 30px 15px;
+    }
+
+    .instruction-section {
+        padding: 30px 20px;
+        border-radius: 15px;
+    }
+
+    .section-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+        margin-bottom: 30px;
+        padding-bottom: 20px;
+    }
+
+    .section-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 28px;
+    }
+
+    .section-title {
+        font-size: 24px;
+    }
+
+    .section-subtitle {
+        font-size: 14px;
+    }
+
+    .step-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 25px 20px;
+        gap: 20px;
+    }
+
+    .step-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .step-number {
+        width: 70px;
+        height: 70px;
+        font-size: 20px;
+    }
+
+    .step-number span {
+        font-size: 22px;
+    }
+
+    .step-number i {
+        font-size: 18px;
+    }
+
+    .step-title {
+        font-size: 20px;
+    }
+
+    .step-description {
+        font-size: 15px;
+    }
+
+    .step-connector {
+        left: 50%;
+        transform: translateX(-50%);
+        background: linear-gradient(180deg, #0aa89e, transparent);
+    }
+
+    .followup-card .step-connector {
+        background: linear-gradient(180deg, #667eea, transparent);
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .hero-title {
+        font-size: 24px;
+    }
+
+    .hero-subtitle {
+        font-size: 14px;
+    }
+
+    .section-title {
+        font-size: 20px;
+    }
+
+    .step-title {
+        font-size: 18px;
+    }
+
+    .step-description {
+        font-size: 14px;
+    }
+}

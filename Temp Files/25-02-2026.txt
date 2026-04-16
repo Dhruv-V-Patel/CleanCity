@@ -1,0 +1,5 @@
+Add forgot password functionality in login page 
+
+in forgot password, use JWT for the generate token then reset password link is sent to user email address and when user click the link open reset password page.
+
+in reset password page, user enter the new password and click on reset btn then verity token and update the user password and redirect the login page.

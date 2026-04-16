@@ -1,0 +1,6 @@
+In signup Page - ADD City and Pincode field
+
+when the staff login, @frontend/src/pages/ManageComplaintByStaff.jsx showing only their city complaint and action buttion and assign option
+
+fix this issues:
+when the admin or staff open edit profile page, navbar not showing manage complaint and profile menu not showing manage user option.

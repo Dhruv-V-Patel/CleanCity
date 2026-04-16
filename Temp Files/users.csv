@@ -1,0 +1,15 @@
+COLUMN_NAME
+id
+name
+email
+password
+role
+phone
+profileimg
+created_at
+updated_at
+USER
+CURRENT_CONNECTIONS
+TOTAL_CONNECTIONS
+MAX_SESSION_CONTROLLED_MEMORY
+MAX_SESSION_TOTAL_MEMORY

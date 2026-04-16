@@ -1,0 +1,13 @@
+COLUMN_NAME
+complaint_id
+user_id
+name
+waste_type
+location
+city
+pincode
+district
+photos
+status
+created_at
+updated_at
